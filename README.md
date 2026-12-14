@@ -1,10 +1,3 @@
-<div align="center">
-
-<h1 align="center"> Ralph Nader </h1>
-<h3 align="center"> MFin @ MIT x MEng @ ENSAE Paris 
-
-##
-
 ### Programming Languages:
 
 <div>
